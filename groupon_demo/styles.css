@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #00a9ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+button {
+    background: #ff5a5f;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #ff2e34;
+}
+
+.deals {
+    display: grid;
+    gap: 18px;
+}
+
+.deal-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+}
+
+.deal-card h2 {
+    margin: 0 0 10px;
+}
+
+.deal-card p {
+    margin: 0 0 10px;
+}
+
+.deal-card .price {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.deal-card button {
+    width: 100%;
+}
